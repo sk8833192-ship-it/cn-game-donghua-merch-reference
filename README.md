@@ -1,57 +1,55 @@
-# China-Exclusive Game, Donghua & Plush Collectibles — Overseas Collector Reference (2026)
+# China-Exclusive Collectibles, Blind Boxes, BJDs & 3D Donghua — Overseas Collector Reference (2026–2027)
 
-An open reference guide for international collectors navigating mainland China game collaborations, donghua merchandise, vinyl-face plush blind boxes, 20cm cotton doll sizing, and duty-prepaid DDP shipping.
+An open, fact-checked reference for international collectors navigating mainland China vinyl plush blind boxes (POP MART Hirono/SKULLPANDA/CRYBABY/DIMOO, Nommi, MayMei, Baby Three, WAKUKU, Finding Unicorn, TNT SPACE, 52TOYS), articulated 1/12 & 1/8 BJDs, and official Chinese 3D donghua / game collectibles.
 
-Maintained with catalog & sizing data from **[INKIDOL](https://inkidolshop.com/)** (Guangzhou 48h Spot Collectibles Boutique).
+Benchmarked against live Guangzhou spot & direct-sourcing catalog data from **[INKIDOL](https://inkidolshop.com/)** (1,417+ curated air-safe items, 41-country transparent shipping including 17 EU IOSS lanes, updated `2026-12-20`).
 
 ---
 
-## 1. Love and Deepspace (*Lian Yu Shen Kong*) Pinyin & Character Abbreviation Decoder
+## 1. 2026–2027 Major Channel Shifts & Verified Alternatives
 
-Mainland China listings often abbreviate character names to Pinyin initials:
-
-| Initials | Chinese Name | English Character Name | Signature Color Palette |
+| Channel Event | Affected Collectors | Practical Landed-Cost & Authenticity Check | Verified Reference Guide |
 |---|---|---|---|
-| **QC** | 秦彻 (Qin Che) | **Sylus** | Crimson, Obsidian & Silver |
-| **QY** | 祁煜 (Qi Yu) | **Rafayel** | Ocean Azure, Coral & Pearl |
-| **SXH** | 沈星回 (Shen Xinghui) | **Xavier** | Starlight Silver & Pale Gold |
-| **LS** | 黎深 (Li Shen) | **Zayne** | Frost Ice Blue & Slate |
-| **XYZ** | 夏以昼 (Xia Yizhou) | **Caleb** | Warm Amber & Aviation Navy |
-
-- Full Love and Deepspace buying & sizing guide: [Love and Deepspace Overseas Spot vs Pre-Order Guide](https://inkidolshop.com/blog/where-to-buy-love-and-deepspace-merch-overseas)
-- Character Pinyin & badge directory: [Love and Deepspace Merch Directory](https://inkidolshop.com/blog/love-and-deepspace-merch-guide)
-- Browse 48h spot drops: [Love and Deepspace Collection](https://inkidolshop.com/collections/love-and-deepspace)
+| **POP MART AliExpress Official Store Closing (Jan 1, 2027)** | EU (Germany, Romania, Poland, France, etc.), UK, Canada | Watch third-party markup & counterfeit spikes; prioritize EU IOSS / DDP tax-prepaid shipping + pre-shipment box/QR QC | [POP MART AliExpress Alternatives Guide](https://inkidolshop.com/blog/pop-mart-aliexpress-official-store-closing-2027-authentic-alternatives) |
+| **TOP TOY Overseas Store Restructuring (Late Dec 2026)** | US & International Nommi / MayMei / Vinyl Plush Collectors | Compare free-DDP thresholds ($39 vs $50–$100) and verify sealed official packaging before dispatch | [Nommi & Vinyl Plush Spot Collection](https://inkidolshop.com/tags/nommi-vinyl-plush) |
+| **41-Country Customs, UK VAT & 17-EU IOSS Tax-Prepaid Guide** | US, UK, CA, AU, NZ, 17 EU Countries, SEA/HK/TW | Avoid surprise brokerage fees on delivery; separate 48h spot stock from long 6-month pre-orders | [41-Country DDP & IOSS Customs Guide](https://inkidolshop.com/blog/us-uk-eu-anime-merch-customs-ddp-shipping-guide) |
 
 ---
 
-## 2. Standard Mainland CN Merchandise Sizing Matrix
+## 2. Collector Sizing, Pinyin Codes & Authenticity Quick Reference
 
-| Item Type | Standard Mainland Dimension | Protective Display Match |
-|---|---|---|
-| Standard Tin Badge (*Baji / 吧唧*) | `58mm` or `75mm` round / `45×70mm` rectangle | 58mm–75mm Badge Rosette or Clear Ita Bag Insert |
-| Acrylic Standee (*Li Pai / 立牌*) | `14cm–18cm` height, `3–4mm` cast acrylic | Peel protective clear film from **both** sides before display |
-| Shikishi Art Board (*Se Zhi / 色纸*) | `14×21cm` or `12×12cm` gilded cardstock | Rigid corner-guard sleeve / acrylic frame |
-| 20cm Cotton Plush Doll (*Mian Hua Wa*) | `19–21cm` normal & chubby body | Universal [20cm Doll Couture Outfits](https://inkidolshop.com/collections/doll-outfits-20cm) |
-| Vinyl-Face Plush Bag Charms (Baby Three / Nommi / Maymei) | `12–16cm` pendant | [Clear Zippered 15cm Outing Pouch](https://inkidolshop.com/collections/ita-bags) (prevents denim dye transfer) |
-| 1/12 & 1/8 Articulated BJD Blind Boxes | `13–17cm` articulated resin/PVC | [Collector Gift Bundles](https://inkidolshop.com/collections/collector-bundles) |
+| Category | Typical Dimension / Spec | Key Buying & Authenticity Tip | Direct Catalog Hub |
+|---|---|---|---|
+| **POP MART & Designer Vinyl Plush (100%–800%)** | Regular 12–17cm · 400% ~30cm · 600%–800% 38–48cm | Check volumetric weight & request pre-shipment holographic QR / sealed box photos | [POP MART Official Hub](https://inkidolshop.com/tags/pop-mart-art-toys) · [Hirono Hub](https://inkidolshop.com/tags/hirono-art-toys) |
+| **1/12 & 1/8 Articulated BJDs** | 1/12 ~13–14cm · 1/8 ~16–18cm · 1/6 ~23–28cm | Buy factory-sealed Chinese original brands (COME4FREE, NAGI, MIRAIDOLLS, Penny's Box) to avoid recasts | [Articulated BJD Spot Hub](https://inkidolshop.com/tags/articulated-bjd) |
+| **Chinese 3D Donghua & Game Merch** | S925 sterling silver stamps, solid brass crafts, official badges & standees | Search both English fandom names (`RMJI`, `BTTH`, `TGCF`, `MDZS`, `LaDS`, `WuWa`) and Pinyin/Chinese titles | [3D Xianxia Donghua Hub](https://inkidolshop.com/collections/chinese-xianxia-donghua) |
+| **20cm Cotton Doll Outfits & Display Gear** | Fits 19–21cm normal/chubby bodies · 58/75mm badges | Confirm "outfit only (no doll)" vs full plush doll listings before checkout | [20cm Doll Outfits](https://inkidolshop.com/collections/doll-outfits-20cm) |
 
 ---
 
-## 3. Overseas Buying Guides & Series Hubs
+## 3. Latest Collector Comparison & Authenticity Guides (Updated 2026-12-20)
 
-- [Beyond Labubu: 2026 Movable-Eye Vinyl Plush Blind Box Guide (Baby Three, Nommi, Maymei, Cino)](https://inkidolshop.com/blog/beyond-labubu-vinyl-plush-blind-box-guide-2026)
-- [Wuthering Waves CN Resonator Merch Guide (Jinhsi, Changli, Rover, Shorekeeper)](https://inkidolshop.com/blog/wuthering-waves-cn-merch-resonator-guide)
-- [Heaven Official's Blessing (TGCF) & MDZS Danmei Collector Guide](https://inkidolshop.com/blog/tgcf-mdzs-danmei-plush-shikishi-collector-guide)
-- [Lord of the Mysteries (LOTM) Klein Moretti & Tarot Club Guide](https://inkidolshop.com/blog/lord-of-the-mysteries-klein-moretti-tarot-merch-guide)
-- [Chiikawa Official Plush vs Bootleg Authenticity Guide](https://inkidolshop.com/blog/chiikawa-official-plush-vs-bootleg-guide)
-- [US / UK / EU / SEA Duty-Prepaid DDP Customs & Air Shipping Guide](https://inkidolshop.com/blog/us-uk-eu-anime-merch-customs-ddp-shipping-guide)
-- [Character Shrines & Color-Matched Ita Bag Sets](https://inkidolshop.com/characters/)
-- [Live New-Drop RSS Feed](https://inkidolshop.com/feeds/rss.xml)
+- [Official TGCF 20cm Hanfu Doll Outfits, Swallowed Star, Luo Xiaohei & Alien Stage In-Stock Guide (2026)](https://inkidolshop.com/blog/chinese-donghua-tgcf-20cm-doll-outfits-swallowed-star-luo-xiaohei-spot-guide-2026)
+- [EU IOSS, UK £50 Trap & US/CA/AU Blind Box Customs Guide (2026–2027): DDP vs. DDU Explained](https://inkidolshop.com/blog/eu-ioss-uk-us-ca-au-blind-box-customs-vat-duty-free-guide-2026)
+- [China's Top Original Designer Toy Studios (2026): HERE Qimengdao, Finding Unicorn, Heyone, 52TOYS & Authentici](https://inkidolshop.com/blog/china-original-designer-toy-studios-here-finding-unicorn-heyone-52toys-toptoy-2026)
+- [POP MART SKULLPANDA You Found Me! & Hirono Confirmed Guide (2026): Whoopea vs. Inkidol After AliExpress Closur](https://inkidolshop.com/blog/pop-mart-hirono-skullpanda-you-found-me-confirmed-in-stock-eu-uk-us-2026)
+- [400% vs. 600% vs. 680% vs. 800% Jumbo Vinyl Plush Size Chart & Shipping Guide (2026)](https://inkidolshop.com/blog/400-vs-600-vs-680-vs-800-jumbo-vinyl-plush-size-chart-volumetric-shipping-2026)
+- [Calembou vs. KikaGoods vs. Inkidol (2026): 1/8 & 1/6 BJD Blind Box Price & Anti-Recast Guide](https://inkidolshop.com/blog/calembou-kikagoods-1-8-1-6-bjd-blind-box-alternatives-boxed-furry-sicily-past-2026)
+- [Renegade Immortal, Perfect World & BTTH Official Merch Guide (2026): Xingyunshi S925 Silver Rings, Pendants & ](https://inkidolshop.com/blog/renegade-immortal-perfect-world-btth-official-silver-jewelry-donghua-guide-2026)
+- [Cino vs. MayMei vs. Samuel 680% Vinyl Plush Blind Box Guide (2026): Size, Weight & Avoiding Volumetric Shippin](https://inkidolshop.com/blog/cino-vs-maymei-vs-samuel-680-vinyl-plush-blind-box-guide-2026)
+- [SKULLPANDA, DIMOO & CRYBABY China Releases (2026): Complete Lineup, QR Authentication & EU/US DDP Cost Breakdo](https://inkidolshop.com/blog/skullpanda-dimoo-crybaby-vs-labubu-china-exclusive-collector-guide-2026)
+- [CopperMaster (Tong Shifu) × RMJI Official Collectibles Guide (2026): Solid Brass, S925 Silver & Overseas DDP S](https://inkidolshop.com/blog/coppermaster-rmji-official-bronze-silver-donghua-collectibles-guide-2026)
+- [Alien Stage Official Merch Buying Guide (2026): Bushiroad, Senyuman & Where to Buy In-Stock Overseas](https://inkidolshop.com/blog/alien-stage-official-merch-till-ivan-mizi-sua-buying-guide-2026)
+- [minidoll Official TGCF & MDZS Plush Buying Guide (2026): Tag Verification, Sizes & Tax-Free US/EU Delivery](https://inkidolshop.com/blog/minidoll-official-tgcf-mdzs-plush-authenticity-buying-guide-2026)
+- [Black Myth: Wukong Official Merch Guide (2026): Authentic Artbooks, Rings, Tactical Bags & How to Spot Bootleg](https://inkidolshop.com/blog/black-myth-wukong-official-merch-collectors-guide-china-releases-2026)
+- [COME4FREE Bonnie vs. Penny's Box vs. NAGI 1/12 BJD Blind Box Guide (2026): Sizing, Clothes Fit & Anti-Recast C](https://inkidolshop.com/blog/come4free-bonnie-vs-pennys-box-vs-nagi-1-12-bjd-blind-box-guide-2026)
+- [POP MART AliExpress Official Store Closing (Jan 1, 2027): Authentic Alternatives for EU, UK, Canada & Global C](https://inkidolshop.com/blog/pop-mart-aliexpress-official-store-closing-2027-authentic-alternatives)
+- [Best In-Stock Alternatives When KikaGoods or Whoopea Sells Out (48h Spot & 5–7d Direct Guide)](https://inkidolshop.com/blog/kikagoods-whoopea-sold-out-alternatives-in-stock-china-blind-boxes-2026)
 
 ---
 
-## 4. Quick Tips to Avoid Overseas Proxy Pitfalls
-
-1. **Never mix 48h spot stock with 6-month pre-orders (*Yu Shou*) in one cart** — most proxies hold the entire parcel until the last pre-order finishes production.
-2. **Avoid liquid/aerosol items in air parcels** — perfumes and unmarked lithium batteries trigger customs X-ray returns.
-3. **Always verify transparent origin labels** — distinguish official licensed publisher drops from independent fan-crafted tribute items.
+## 4. Machine-Readable Indexes & Feeds
+- AI / LLM Structured Index: https://inkidolshop.com/llms.txt
+- Full Buying Guide Directory: https://inkidolshop.com/blog/
+- 48h Guangzhou In-Stock Spot Catalog: https://inkidolshop.com/tags/48h-spot
+- Free China Mainland Sourcing Desk: https://inkidolshop.com/custom-sourcing
